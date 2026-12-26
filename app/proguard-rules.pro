@@ -1,0 +1,3 @@
+-keepattributes Signature, InnerClasses, EnclosingMethod
+-keep class com.carrycheck.app.data.model.** { *; }
+-keep class com.carrycheck.app.service.** { *; }
